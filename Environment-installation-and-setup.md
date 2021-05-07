@@ -1,5 +1,4 @@
-# Getting started
-## 1. Environment installation and setup
+# Environment installation and setup
 Development kits: 
 * Node: v10+ 
 * NPM: v6+
