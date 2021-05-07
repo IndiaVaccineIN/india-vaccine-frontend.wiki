@@ -66,7 +66,7 @@ Real world example can look like this:
 
 > To know more follow up this link: https://www.conventionalcommits.org/en/v1.0.0/
 
-## d. Commit Review Process
+## d. Code Review Process
 
 Once commit is pushed to GitHub, it is requested you to raise pull-request in github, where keeping the base branch as `dev` branch.
 
