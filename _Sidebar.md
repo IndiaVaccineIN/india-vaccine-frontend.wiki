@@ -1,3 +1,4 @@
+Getting Started
 * Environment Installation and Setup
 * Project Installation and Setup
 * Contribution Guidelines
