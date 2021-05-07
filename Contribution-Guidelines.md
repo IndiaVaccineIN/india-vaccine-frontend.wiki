@@ -71,15 +71,3 @@ Real world example can look like this:
 Once commit is pushed to GitHub, it is requested you to raise pull-request in github, where keeping the base branch as `dev` branch.
 
 Other members will review by assigning themselves as reviewer to Pull requests. Once code review is done, we will merge the requested branch with the dev branch.
-
-
-## 4. Deployment and release management [TBD]
-It will be taken care by core members of the repo.
-connect with @preetjdp @harsha  for any further details. 
-
-## 5. Useful Links
-* Github repo: https://github.com/IndiaVaccineIN/india-vaccine-frontend 
-* Issue tracker : https://github.com/IndiaVaccineIN/india-vaccine-frontend/projects/1
-* Cowin Arch details : https://github.com/cowinapi/developer.cowin/blob/ace0cfa7b8e18b0c56d72c4b65c9f19e2198be4f/CoWIN_RegAppointment_API_Spec_V2.pdf
-* Figma design document:  https://www.figma.com/file/ifevQqQqavhzo6U56oV6Zg/Vaccinate-India?node-id=0%3A1
-* Search API : http://indiavaccine.ofpiyu.sh/docs/#/CVC/Search
